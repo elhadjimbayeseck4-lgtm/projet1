@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page de Présentation Géomatique</title>
+  <link rel="stylesheet" href="css/css.css">
+  
+</head>
+<body>
+
+  <nav>
+    <button id="btnBienvenue">Bienvenue</button>
+    <button id="btnCarte">Carte</button>
+  </nav>
+
+  <section id="Bienvenue" class="fenetre active">
+  <h1>Bienvenue sur le Portail de Pédologie</h1>
+
+  <p>
+    Ce portail est dédié à l’étude des <span class="highlight">sols</span>, à leur caractérisation
+    et à leur cartographie. <br>
+    Vous y trouverez des informations sur les types de sols, leurs propriétés,
+    leur répartition spatiale ainsi que des outils d’analyse pédologique.
+  </p>
+
+  <img src="images/logo_UAM.png" alt="Exemple de carte placeholder">
+
+  <p>
+    Pour en savoir plus, visitez la page de
+    <a href="https://fr.wikipedia.org/wiki/P%C3%A9dologie" target="_blank">la Pédologie sur Wikipédia</a>.
+  </p>
+
+  <ul>
+    <li>Classification des sols</li>
+    <li>Cartographie pédologique</li>
+    <li>Analyse des propriétés physiques et chimiques</li>
+  </ul>
+
+  <ol>
+    <li>Collecte des échantillons de sol</li>
+    <li>Analyse en laboratoire</li>
+    <li>Cartographie et interprétation</li>
+  </ol>
+
+  <form id="contactForm">
+    <label for="nom">Nom :</label><br>
+    <input type="text" id="nom" name="nom" required><br>
+
+    <label for="email">Email :</label><br>
+    <input type="email" id="email" name="email" required><br>
+
+    <button type="button" id="btnSubmit">Envoyer</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Étude</th>
+        <th>Statut</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Cartographie des types de sols</td>
+        <td>En cours</td>
+      </tr>
+      <tr>
+        <td>Analyse de la fertilité des sols</td>
+        <td>Terminé</td>
+      </tr>
+      <tr>
+        <td>Évaluation de la dégradation des sols</td>
+        <td>À venir</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+  <section id="Carte" class="fenetre">
+    <h2>Carte Interactive Locale</h2>
+    <div class="carte-wrapper">
+      <iframe
+      src="cartes/qgis2web_2026_06_15-23_26_55_058736/index.html"
+      width="100%"
+      height="600">
+    </iframe>
+    </div>
+  </section>
+
+  <script src="javascript/java.js"></script>
+
+  <div id="footer">
+    <p>© 2025 &mdash; Portail Géomatique</p>
+  </div>
+  
+
+</body>
+
+</html>
